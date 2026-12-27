@@ -1,0 +1,15 @@
+﻿{
+  "publisher": "Mustafa Alhaj Mustafa",
+  "edition": "Windows 11 Pro Lite - Mustafa Edition",
+  "repository": "https://github.com/mustafaalhaj/Mustafa_Edition_Updater_Windows_11",
+  "channels": {
+    "win11": {
+      "version": "1.0.0",
+      "release_date": "2026-12-27",
+      "download_url": "https://github.com/mustafaalhaj/Mustafa_Edition_Updater_Windows_11/releases/download/win11-v1.0.0/Mustafa_WIN11_Update_v1.0.0.zip",
+      "sha256": "D6020F40FB6175ECC779ECE6B0DFCAC09A2B4D9B834FD10BFF12E129BE0CF0AC",
+      "notes_ar": "• الإصدار الأساسي المستقر لنظام التحديثات الأونلاين لنسخة Windows 11 Pro Lite — Mustafa Edition.",
+      "notes_en": "• Initial OTA release for Windows 11 Pro Lite — Mustafa Edition."
+    }
+  }
+}
